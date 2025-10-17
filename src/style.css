@@ -1,0 +1,12 @@
+.results {
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.results p {
+  margin: 5px 0;
+}
+.results .highlight {
+  background-color: yellow;
+  font-weight: bold;
+}

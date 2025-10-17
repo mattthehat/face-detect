@@ -5,12 +5,13 @@ A browser-based proof of concept for face recognition using [face-api.js](https:
 ## Features
 
 - 🔍 **Face Recognition** - Compare two images to identify if they show the same person
-- � **Confidence Scoring** - Get percentage confidence in the match result
-- �️ **Face Detection** - Automatic face detection with bounding boxes
-- � **Landmark Detection** - 68-point facial landmark visualization
-- 🎯 **Euclidean Distance** - Mathematical similarity measurement
+- 📊 **Confidence Scoring** - Get percentage confidence in the match result
+- 🎯 **Face Detection** - Automatic face detection with bounding boxes
+- 📍 **Landmark Detection** - 68-point facial landmark visualization
+- 📏 **Euclidean Distance** - Mathematical similarity measurement
 - 📱 **Responsive Design** - Works on desktop and mobile devices
 - 🖱️ **Drag & Drop** - Easy image upload with drag and drop support
+- 🖼️ **Image Optimization** - Built-in tools to optimize and resize images for better performance
 
 ## Tech Stack
 
@@ -39,7 +40,13 @@ A browser-based proof of concept for face recognition using [face-api.js](https:
    ```
    This will download all necessary face-api.js models (~15MB total) to the `public/models` directory.
 
-3. **Start the development server:**
+3. **(Optional) Optimize images:**
+   ```bash
+   npm run optimize-images
+   ```
+   This will optimize and resize all JPG images in the `public/images` folder for better web performance.
+
+4. **Start the development server:**
    ```bash
    npm run dev
    ```
